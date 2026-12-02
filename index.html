@@ -4,111 +4,320 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#170d2d">
-<title>شماره خاله | صفحه اصلی</title>
-<meta name="description" content="صفحه معرفی شماره خاله و دسترسی به صفحات اختصاصی و اطلاعات تماس.">
+
+<title>شماره خاله | شماره تماس و برنامه حضوری در شهرهای ایران</title>
+
+<meta name="description" content="شماره خاله و شماره برنامه حضوری در شهرهای ایران. تماس با شماره‌های 09033828998، 09300258203 و 09306468747.">
+
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://delb7943-ops.github.io/khaleh-number-new/">
+
+<meta property="og:title" content="شماره خاله | شماره تماس و برنامه حضوری">
+<meta property="og:description" content="دسترسی به شماره‌های تماس و برنامه حضوری در شهرهای ایران">
+<meta property="og:type" content="website">
+
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;
  font-family:Tahoma,Arial,sans-serif;
  color:#fff;
- background:radial-gradient(circle at top,#57318a,#170d2d 55%,#090611);
+ background:
+ radial-gradient(circle at top,#59228b 0,#211039 48%,#10091c 100%);
  min-height:100vh;
 }
+.container{max-width:1100px;margin:auto;padding:20px}
 header{
- padding:28px 16px;
  text-align:center;
- border-bottom:1px solid #d6adff55;
- background:#ffffff08;
+ padding:35px 15px;
+ border:1px solid #e8c66c66;
+ border-radius:25px;
+ background:linear-gradient(135deg,#ffffff18,#ffffff05);
+ box-shadow:0 10px 40px #0005;
 }
-.logo{font-size:30px;font-weight:bold;color:#f5d58b;text-shadow:0 0 18px #d9a8ff}
-header p{color:#e3d6f6;font-size:13px}
-.container{max-width:900px;margin:auto;padding:25px 16px}
+.logo{
+ font-size:35px;
+ font-weight:bold;
+ color:#ffe39a;
+ text-shadow:0 0 18px #e6b94c;
+}
+.subtitle{color:#e9d8ff;line-height:2}
 .clock{
- text-align:center;padding:18px;border:1px solid #e8c87966;
- border-radius:18px;background:#ffffff0b;margin-bottom:25px;
+ margin-top:15px;
+ color:#ffdf8a;
+ font-size:15px;
 }
-#time{font-size:27px;color:#ffdf91;direction:ltr}
-#date{margin-top:9px;color:#e5d5f7}
-h2{text-align:center;color:#f7d995;font-size:22px}
-.intro{text-align:center;line-height:2;color:#e8ddf5}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:25px}
-.card{
- background:linear-gradient(145deg,#ffffff18,#ffffff06);
- border:1px solid #d7b4ff66;border-radius:20px;
- padding:25px 15px;text-align:center;
- box-shadow:0 8px 25px #0005;
+h2{
+ color:#ffdc86;
+ text-align:center;
+ margin:35px 0 20px;
 }
-.number{font-size:21px;color:#ffdf91;font-weight:bold;direction:ltr}
-.card p{color:#e5d9f3;line-height:1.8}
-a.btn{
- display:inline-block;text-decoration:none;color:#21132e;
- background:linear-gradient(90deg,#f2cf7d,#fff0bd);
- padding:11px 22px;border-radius:30px;font-weight:bold;
+.cards{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:15px;
 }
-.note{margin-top:30px;padding:18px;border-radius:15px;background:#ffffff0b;line-height:2;color:#e5d9f3}
-footer{text-align:center;padding:25px;color:#bba9d0;font-size:12px}
+.card,.province{
+ background:linear-gradient(140deg,#ffffff1c,#ffffff08);
+ border:1px solid #d9b75e77;
+ border-radius:18px;
+ padding:18px;
+ box-shadow:0 8px 25px #0003;
+ backdrop-filter:blur(12px);
+}
+.card{text-align:center}
+.phone{
+ display:block;
+ margin:10px auto;
+ padding:12px;
+ border-radius:12px;
+ text-decoration:none;
+ color:#24152f;
+ background:linear-gradient(110deg,#f8df9c,#d5a83d);
+ font-weight:bold;
+ direction:ltr;
+}
+.phone:hover{filter:brightness(1.12)}
+.card p{color:#eadcf8;line-height:1.9}
+.intro{
+ line-height:2.2;
+ color:#f0e5ff;
+ text-align:center;
+ margin:25px 0;
+}
+.province{padding:0;margin:12px 0;overflow:hidden}
+.province summary{
+ cursor:pointer;
+ padding:19px;
+ color:#ffe19a;
+ font-weight:bold;
+ font-size:17px;
+ list-style:none;
+}
+.province summary::-webkit-details-marker{display:none}
+.province summary:after{
+ content:"＋";
+ float:left;
+ color:#ffdc86;
+}
+.province[open] summary:after{content:"－"}
+.city-list{
+ padding:5px 15px 18px;
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+ gap:12px;
+}
+.city{
+ background:#170d27a8;
+ border:1px solid #d8b45b55;
+ border-radius:13px;
+ padding:13px;
+}
+.city-name{
+ color:#ffe19a;
+ font-weight:bold;
+ margin-bottom:10px;
+}
+.city-label{
+ color:#e7d2ff;
+ font-size:12px;
+ margin-bottom:8px;
+}
+.city a{
+ display:block;
+ color:#ffe5a7;
+ direction:ltr;
+ text-align:center;
+ text-decoration:none;
+ padding:8px;
+ margin-top:6px;
+ background:#ffffff12;
+ border-radius:8px;
+}
+.city a:hover{background:#ffffff25}
+#status{
+ text-align:center;
+ color:#ffdf91;
+ padding:20px;
+}
+footer{
+ text-align:center;
+ color:#cbb8df;
+ line-height:2;
+ padding:30px 10px;
+ margin-top:30px;
+ border-top:1px solid #ffffff22;
+}
+footer a{color:#ffdc86}
 </style>
 </head>
+
 <body>
+<div class="container">
+
 <header>
  <div class="logo">شماره خاله</div>
- <p>صفحه اصلی و راهنمای دسترسی به صفحات اختصاصی</p>
+ <div class="subtitle">
+  دسترسی به شماره‌های تماس و برنامه حضوری
+  <br>
+  معرفی شماره‌ها در شهرهای مختلف ایران
+ </div>
+ <div class="clock" id="clock"></div>
 </header>
 
-<main class="container">
- <div class="clock">
-  <div id="time">۰۰:۰۰:۰۰</div>
-  <div id="date">در حال بارگذاری تاریخ...</div>
- </div>
-
- <h2>به وب‌سایت ما خوش آمدید</h2>
- <p class="intro">
-  در این صفحه می‌توانید به صفحات اختصاصی شماره‌ها دسترسی پیدا کنید.
-  برای مشاهده اطلاعات هر شماره، صفحه مربوط به آن را انتخاب کنید.
- </p>
+<section>
+ <h2>شماره‌های تماس</h2>
 
  <div class="cards">
-  <section class="card">
-   <div class="number">09033828998</div>
-   <p>صفحه اختصاصی شماره اول</p>
-   <a class="btn" href="09033828998.html">مشاهده صفحه</a>
-  </section>
 
-  <section class="card">
-   <div class="number">09300258203</div>
-   <p>صفحه اختصاصی شماره دوم</p>
-   <a class="btn" href="09300258203.html">مشاهده صفحه</a>
-  </section>
+  <div class="card">
+   <h3>شماره خاله</h3>
+   <p>ارتباط با منشی و پاسخ‌گویی تماس‌ها</p>
+   <a class="phone" href="tel:09033828998">09033828998</a>
+  </div>
 
-  <section class="card">
-   <div class="number">09306468747</div>
-   <p>صفحه اختصاصی شماره سوم</p>
-   <a class="btn" href="09306468747.html">مشاهده صفحه</a>
-  </section>
+  <div class="card">
+   <h3>شماره تماس دوم</h3>
+   <p>ارتباط و هماهنگی تلفنی</p>
+   <a class="phone" href="tel:09300258203">09300258203</a>
+  </div>
+
+  <div class="card">
+   <h3>شماره تماس سوم</h3>
+   <p>ارتباط و هماهنگی تلفنی</p>
+   <a class="phone" href="tel:09306468747">09306468747</a>
+  </div>
+
  </div>
+</section>
 
- <div class="note">
-  <strong style="color:#f7d995">راهنما</strong><br>
-  این وب‌سایت در حال تکمیل است. صفحات اختصاصی به‌تدریج آماده و منتشر خواهند شد.
- </div>
-</main>
+<div class="intro">
+ <h2>شماره خاله در استان‌ها و شهرهای ایران</h2>
+ در این قسمت می‌توانید استان موردنظر خود را انتخاب کنید
+ و شهرهای آن را مشاهده نمایید.
+ شماره‌های تماس و برنامه حضوری در کنار نام شهرها قرار گرفته‌اند.
+</div>
+
+<div id="status">در حال دریافت فهرست استان‌ها و شهرها...</div>
+<div id="provinces"></div>
 
 <footer>
- © تمامی حقوق این وب‌سایت محفوظ است.
+ <p>شماره خاله | راهنمای شماره‌های تماس</p>
+ <p>شماره‌های تماس و اطلاعات ارتباطی در این صفحه قابل مشاهده هستند.</p>
+ <p>
+  <a href="09033828998.html">صفحه شماره خاله</a> |
+  <a href="09300258203.html">صفحه تماس دوم</a> |
+  <a href="09306468747.html">صفحه تماس سوم</a>
+ </p>
+ <p>منبع داده شهرها:
+ <a href="https://github.com/sajaddp/list-of-cities-in-Iran" target="_blank" rel="noopener">فهرست شهرهای ایران</a></p>
 </footer>
+
+</div>
 
 <script>
 function updateClock(){
  const now=new Date();
- document.getElementById("time").textContent=
- now.toLocaleTimeString("fa-IR");
- document.getElementById("date").textContent=
- now.toLocaleDateString("fa-IR",{year:"numeric",month:"long",day:"numeric",weekday:"long"});
+ document.getElementById("clock").textContent=
+ "ساعت: "+now.toLocaleTimeString("fa-IR")+
+ " | تاریخ: "+now.toLocaleDateString("fa-IR");
 }
 updateClock();
 setInterval(updateClock,1000);
+
+const phones=[
+ "09033828998",
+ "09300258203",
+ "09306468747"
+];
+
+const dataURL=
+"https://raw.githubusercontent.com/sajaddp/list-of-cities-in-Iran/main/dist/json/";
+
+async function loadCities(){
+ const status=document.getElementById("status");
+ const container=document.getElementById("provinces");
+
+ try{
+  const [provinceResponse,cityResponse]=await Promise.all([
+   fetch(dataURL+"provinces.json"),
+   fetch(dataURL+"cities-filtered.json")
+  ]);
+
+  if(!provinceResponse.ok || !cityResponse.ok){
+   throw new Error("دریافت اطلاعات ناموفق بود");
+  }
+
+  const provinces=await provinceResponse.json();
+  const cities=await cityResponse.json();
+
+  const provinceMap=new Map();
+
+  provinces.forEach(p=>{
+   provinceMap.set(p.id,{
+    name:p.name,
+    cities:[]
+   });
+  });
+
+  cities.forEach(city=>{
+   const province=provinceMap.get(city.province_id);
+   if(province){
+    province.cities.push(city.name);
+   }
+  });
+
+  let html="";
+
+  provinces.forEach((p,index)=>{
+   const item=provinceMap.get(p.id);
+   if(!item) return;
+
+   const uniqueCities=[...new Set(item.cities)].sort((a,b)=>a.localeCompare(b,"fa"));
+
+   html+=`
+   <details class="province">
+    <summary>
+     شماره خاله استان ${item.name}
+     (${uniqueCities.length} شهر)
+    </summary>
+    <div class="city-list">
+   `;
+
+   uniqueCities.forEach(city=>{
+    html+=`
+     <div class="city">
+      <div class="city-name">
+       شماره خاله ${city}، استان ${item.name}
+      </div>
+      <div class="city-label">
+       شماره خاله و شماره برنامه حضوری
+      </div>
+      ${phones.map((phone,i)=>`
+       <a href="tel:${phone}" aria-label="تماس با شماره ${phone}">
+        ${phone}
+       </a>
+      `).join("")}
+     </div>
+    `;
+   });
+
+   html+="</div></details>";
+  });
+
+  container.innerHTML=html;
+  status.textContent=
+   "فهرست استان‌ها و شهرها با موفقیت بارگذاری شد.";
+
+ }catch(error){
+  status.textContent=
+   "بارگذاری فهرست شهرها انجام نشد. لطفاً اتصال اینترنت را بررسی کنید.";
+  console.error(error);
+ }
+}
+
+loadCities();
 </script>
+
 </body>
 </html>
