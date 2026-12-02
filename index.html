@@ -1,1 +1,114 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d2d">
+<title>شماره خاله | صفحه اصلی</title>
+<meta name="description" content="صفحه معرفی شماره خاله و دسترسی به صفحات اختصاصی و اطلاعات تماس.">
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ color:#fff;
+ background:radial-gradient(circle at top,#57318a,#170d2d 55%,#090611);
+ min-height:100vh;
+}
+header{
+ padding:28px 16px;
+ text-align:center;
+ border-bottom:1px solid #d6adff55;
+ background:#ffffff08;
+}
+.logo{font-size:30px;font-weight:bold;color:#f5d58b;text-shadow:0 0 18px #d9a8ff}
+header p{color:#e3d6f6;font-size:13px}
+.container{max-width:900px;margin:auto;padding:25px 16px}
+.clock{
+ text-align:center;padding:18px;border:1px solid #e8c87966;
+ border-radius:18px;background:#ffffff0b;margin-bottom:25px;
+}
+#time{font-size:27px;color:#ffdf91;direction:ltr}
+#date{margin-top:9px;color:#e5d5f7}
+h2{text-align:center;color:#f7d995;font-size:22px}
+.intro{text-align:center;line-height:2;color:#e8ddf5}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:25px}
+.card{
+ background:linear-gradient(145deg,#ffffff18,#ffffff06);
+ border:1px solid #d7b4ff66;border-radius:20px;
+ padding:25px 15px;text-align:center;
+ box-shadow:0 8px 25px #0005;
+}
+.number{font-size:21px;color:#ffdf91;font-weight:bold;direction:ltr}
+.card p{color:#e5d9f3;line-height:1.8}
+a.btn{
+ display:inline-block;text-decoration:none;color:#21132e;
+ background:linear-gradient(90deg,#f2cf7d,#fff0bd);
+ padding:11px 22px;border-radius:30px;font-weight:bold;
+}
+.note{margin-top:30px;padding:18px;border-radius:15px;background:#ffffff0b;line-height:2;color:#e5d9f3}
+footer{text-align:center;padding:25px;color:#bba9d0;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">شماره خاله</div>
+ <p>صفحه اصلی و راهنمای دسترسی به صفحات اختصاصی</p>
+</header>
+
+<main class="container">
+ <div class="clock">
+  <div id="time">۰۰:۰۰:۰۰</div>
+  <div id="date">در حال بارگذاری تاریخ...</div>
+ </div>
+
+ <h2>به وب‌سایت ما خوش آمدید</h2>
+ <p class="intro">
+  در این صفحه می‌توانید به صفحات اختصاصی شماره‌ها دسترسی پیدا کنید.
+  برای مشاهده اطلاعات هر شماره، صفحه مربوط به آن را انتخاب کنید.
+ </p>
+
+ <div class="cards">
+  <section class="card">
+   <div class="number">09033828998</div>
+   <p>صفحه اختصاصی شماره اول</p>
+   <a class="btn" href="09033828998.html">مشاهده صفحه</a>
+  </section>
+
+  <section class="card">
+   <div class="number">09300258203</div>
+   <p>صفحه اختصاصی شماره دوم</p>
+   <a class="btn" href="09300258203.html">مشاهده صفحه</a>
+  </section>
+
+  <section class="card">
+   <div class="number">09306468747</div>
+   <p>صفحه اختصاصی شماره سوم</p>
+   <a class="btn" href="09306468747.html">مشاهده صفحه</a>
+  </section>
+ </div>
+
+ <div class="note">
+  <strong style="color:#f7d995">راهنما</strong><br>
+  این وب‌سایت در حال تکمیل است. صفحات اختصاصی به‌تدریج آماده و منتشر خواهند شد.
+ </div>
+</main>
+
+<footer>
+ © تمامی حقوق این وب‌سایت محفوظ است.
+</footer>
+
+<script>
+function updateClock(){
+ const now=new Date();
+ document.getElementById("time").textContent=
+ now.toLocaleTimeString("fa-IR");
+ document.getElementById("date").textContent=
+ now.toLocaleDateString("fa-IR",{year:"numeric",month:"long",day:"numeric",weekday:"long"});
+}
+updateClock();
+setInterval(updateClock,1000);
+</script>
+</body>
+</html>
