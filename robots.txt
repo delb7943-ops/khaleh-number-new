@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://delb7943-ops.github.io/khaleh-number-new/sitemap.xml
+Sitemap: https://khaleh-number-new.delb7943.workers.dev/sitemap-cloudflare.xml
